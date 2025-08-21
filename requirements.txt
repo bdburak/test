@@ -1,0 +1,2 @@
+Flask==2.3.2
+# Pinning the version is good practice for reproducibility
